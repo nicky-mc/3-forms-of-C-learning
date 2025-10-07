@@ -80,3 +80,21 @@ The `Projects` subdirectory contains a folder for each of the guided projects, w
 10. **Crafting a Simple Shell**: `fork`, `execvp`, and `wait`.
 11. **Basic HTTP GET Client**: Socket programming.
 
+# The C# Crucible: From First Code to Enterprise Craft
+
+This directory contains my work for learning C# and the .NET platform, based on "The C# Crucible" guide. The focus is on building modern, high-level applications.
+
+## Structure
+
+* **/Part_01_Forging_Your_Foundation**: Introduction to the .NET ecosystem, the CLR, and setting up the development environment.
+* **/Part_02_Mastering_the_Fundamentals**: Covers the C# basics, including the type system (value vs. reference), collections, control flow, and methods.
+* **/Part_03_Object_Oriented_Programming**: Deep dive into the four pillars of OOP as implemented in C#: Encapsulation, Inheritance, Polymorphism, and Abstraction.
+* **/Part_04_Stepping_into_Intermediate_CSharp**: Explores powerful features like LINQ, delegates, events, lambdas, and asynchronous programming with `async`/`await`.
+* **/Part_05_Exploring_Application_Models**: Practical introductions to building:
+    * Web APIs with ASP.NET Core.
+    * Data-driven apps with Entity Framework Core.
+    * Games with Unity.
+* **/Part_06_Guided_Projects**: A series of projects integrating the concepts learned.
+* **/Part_07_Professional_Practices**: Covers solution structure, unit testing with xUnit/MSTest, and recommended tools.
+
+Each section contains subdirectories for specific topics and exercises, allowing for a structured approach to mastering the language.
